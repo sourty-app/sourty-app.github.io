@@ -2,6 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sourty — Describe the photo, Sourty finds it</title>
 <meta name="description" content="Sourty is an Android app that finds any photo on your phone from a description, in Egyptian Arabic, Modern Standard Arabic or English. It reads the text inside your photos, and it understands them on your phone.">
@@ -29,7 +30,7 @@
 <link rel="preload" href="/assets/fonts/ReadexPro-300.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="/assets/fonts/ReadexPro-600.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="/assets/js/theme.js"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"Sourty (صورتي)","alternateName":"صورتي","operatingSystem":"Android 10+","applicationCategory":"UtilitiesApplication","inLanguage":["ar","en"],"description":"Describe a photo in Arabic or English and Sourty finds it among thousands of photos. Photos are understood on the phone itself.","url":"https://sourty-app.github.io/en/","image":"https://sourty-app.github.io/assets/img/icon-512.png"}
 </script>
