@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>قايمة الانتظار — صورتي</title>
-<meta name="description" content="سجّل في قايمة انتظار صورتي، ونبلّغك أول ما التطبيق ينزل على جوجل بلاي.">
+<meta name="robots" content="noindex">
+<title>صورتي نزل على جوجل بلاي — صورتي</title>
+<meta name="description" content="صورتي نزل على جوجل بلاي. مجاني ومن غير إعلانات.">
 <link rel="canonical" href="https://sourty-app.github.io/waitlist/">
 <link rel="alternate" hreflang="ar" href="https://sourty-app.github.io/waitlist/">
 <link rel="alternate" hreflang="en" href="https://sourty-app.github.io/en/waitlist/">
 <link rel="alternate" hreflang="x-default" href="https://sourty-app.github.io/waitlist/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="صورتي · Sourty">
-<meta property="og:title" content="سجّل في قايمة انتظار صورتي ✨">
-<meta property="og:description" content="اوصف الصورة، وصورتي يطلعهالك. سجّل ونبلّغك أول ما ينزل.">
+<meta property="og:title" content="صورتي نزل على جوجل بلاي 🎉">
+<meta property="og:description" content="صورتي نزل على جوجل بلاي. مجاني ومن غير إعلانات.">
 <meta property="og:url" content="https://sourty-app.github.io/waitlist/">
 <meta property="og:image" content="https://sourty-app.github.io/assets/img/og-ar.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -46,71 +47,12 @@
 
 <main id="main">
   <div class="wrap narrow">
-    <div class="page-head">
-      <h1>سجّل في قايمة الانتظار&nbsp;✨</h1>
-      <p>صورتي لسه بيتجهّز علشان ينزل على جوجل بلاي. تقدر تجرّبه على موبايلك قبل ما ينزل، أو تسيب بياناتك ونبلّغك أول ما ينزل.</p>
-    </div>
-
-    <div class="form-wrap">
-      <!-- data-endpoint = the Google Apps Script web-app URL (tools/WAITLIST_SETUP.md). Empty = preview mode. -->
-      <form class="form" data-waitlist data-endpoint="https://script.google.com/macros/s/AKfycbyCx4sYYJ8Oi8bRlQgfupOWc4MKRLBI8ZF2JYwPU7FBeu-rVr9c0QcF_ZVKI650qOsP/exec" novalidate>
-        <div class="field">
-          <label for="name">اسمك</label>
-          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-err">
-          <p class="err" id="name-err">اكتب اسمك، ولو الاسم الأول.</p>
-        </div>
-        <fieldset class="field choice" aria-describedby="mode-err">
-          <legend>عايز إيه؟</legend>
-          <label class="opt"><input type="radio" name="mode" value="test"><span><b>عايز أجرّبه دلوقتي</b><small>أسبوعين على موبايلي</small></span></label>
-          <ul class="test-note only-test" aria-label="قبل ما تجرّب">
-            <li>على موبايلات أندرويد، مش الآيفون.</li>
-            <li>التحميل حوالي ٣٤١ ميجا.</li>
-            <li>أول مرة هياخد وقت لحد ما يفهم صورك، وبعد كده البحث بيطلع في ثانية.</li>
-            <li>محتاجينه يفضل متسطّب على موبايلك ١٤ يوم.</li>
-          </ul>
-          <label class="opt"><input type="radio" name="mode" value="notify"><span><b>بلّغني لما ينزل</b></span></label>
-          <p class="err" id="mode-err">اختار واحدة من الاتنين.</p>
-        </fieldset>
-        <div class="field">
-          <label for="contact"><span class="only-notify">رقم واتساب أو إيميل</span><span class="only-test">إيميل الجيميل اللي على جوجل بلاي في موبايلك</span></label>
-          <p class="hint" id="contact-hint"><span class="only-notify">علشان نبلّغك أول ما صورتي ينزل.</span><span class="only-test">لازم يكون نفس الإيميل اللي فاتح بيه جوجل بلاي على موبايلك، علشان جوجل يعرفك كمختبر. تلاقيه لو فتحت جوجل بلاي ودوست على صورتك اللي فوق.</span></p>
-          <input id="contact" name="contact" type="text" inputmode="email" autocomplete="email" dir="ltr" maxlength="120" required aria-describedby="contact-hint contact-err">
-          <p class="err" id="contact-err"><span class="only-notify">اكتب رقم واتساب (زي 01012345678) أو إيميل صحيح.</span><span class="only-test">اكتب إيميل الجيميل بتاعك، زي name@gmail.com</span></p>
-        </div>
-        <div class="field">
-          <label for="phone">نوع موبايلك</label>
-          <p class="hint" id="phone-hint">صورتي هينزل لموبايلات أندرويد ١٠ أو أحدث.</p>
-          <input id="phone" name="phone" type="text" maxlength="80" required placeholder="مثلًا: سامسونج A54" aria-describedby="phone-hint phone-err">
-          <div class="chips" aria-label="اختيارات سريعة">
-            <button type="button" data-pick="سامسونج">سامسونج</button>
-            <button type="button" data-pick="شاومي / ريدمي">شاومي / ريدمي</button>
-            <button type="button" data-pick="أوبو">أوبو</button>
-            <button type="button" data-pick="ريلمي">ريلمي</button>
-            <button type="button" data-pick="هونر">هونر</button>
-            <button type="button" data-pick="هواوي">هواوي</button>
-            <button type="button" data-pick="فيفو">فيفو</button>
-            <button type="button" data-pick="إنفينكس / تكنو">إنفينكس / تكنو</button>
-            <button type="button" data-pick="آيفون">آيفون</button>
-          </div>
-          <p class="ios-note" id="ios-note" role="status" hidden>صورتي لسه مش متاح على الآيفون. سجّل وهنبلّغك أول ما ينزل.</p>
-          <p class="err" id="phone-err">اكتب نوع موبايلك، أو اختار من اللي فوق.</p>
-        </div>
-        <div class="field">
-          <label for="wish">إيه أكتر صورة بتدوّر عليها في موبايلك ومبتلاقيهاش؟</label>
-          <p class="hint" id="wish-hint">مش لازم، لكن هتفرق معانا جدًا&nbsp;💡</p>
-          <textarea id="wish" name="wish" maxlength="500" placeholder="مثلًا: إيصال الكهربا، أو صورة البطاقة…" aria-describedby="wish-hint"></textarea>
-        </div>
-        <div class="hp" aria-hidden="true"><label for="website">سيب الخانة دي فاضية</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-        <p class="consent">بنستخدم بياناتك علشان نبلّغك لما صورتي ينزل، أو نضيفك كمختبر على جوجل بلاي لو اخترت التجربة. مش هنديها لحد تاني، وتقدر تطلب نمسحها في أي وقت. التفاصيل في <a href="/privacy/#website">سياسة الخصوصية</a>.</p>
-        <button class="btn" type="submit">سجّلني</button>
-        <p class="form-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="thanks" role="status">
-        <h2 tabindex="-1">اتسجّلت، شكرًا ليك&nbsp;🎉</h2>
-        <p class="only-notify">أول ما صورتي ينزل على جوجل بلاي، هنبلّغك.</p>
-        <p class="only-test">هنضيف إيميلك كمختبر على جوجل بلاي، ونبعتلك لينك التجربة على الإيميل ده.</p>
-        <p style="margin-top:20px"><a href="/">ارجع للرئيسية</a></p>
-      </div>
+    <div class="page-head launched">
+      <h1>صورتي نزل على جوجل بلاي&nbsp;🎉</h1>
+      <p>قايمة الانتظار خلصت، وصورتي بقى متاح للتحميل. مجاني ومن غير إعلانات، لموبايلات أندرويد ١٠ أو أحدث.</p>
+      <div class="actions get-row"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.sourty.app"><img src="/assets/img/play-badge-ar.png" alt="احصل عليه من Google Play" width="478" height="142"></a><div class="qr-card"><img src="/assets/img/qr-play.svg" alt="" width="96" height="96"><p><b>فاتح من الكمبيوتر؟</b><br>صوّر الكود بكاميرا موبايلك، وهيفتحلك صورتي على جوجل بلاي.</p></div></div>
+      <p class="ios-note-dl">صورتي متاح على موبايلات أندرويد، ولسه مش متاح على الآيفون.</p>
+      <p class="thanks-note">شكرًا لكل اللي سجّل وجرّب معانا&nbsp;🙏</p>
     </div>
   </div>
 </main>
@@ -124,6 +66,7 @@
       <a href="/en/waitlist/" hreflang="en" lang="en">English</a>
     </nav>
   </div>
+  <div class="wrap"><p class="tm">شركة Google LLC هي صاحبة العلامة التجارية Google Play وشعارها.</p></div>
 </footer>
 </body>
 </html>

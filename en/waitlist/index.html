@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Join the waitlist — Sourty</title>
-<meta name="description" content="Join the Sourty waitlist and we'll let you know as soon as the app is on Google Play.">
+<meta name="robots" content="noindex">
+<title>Sourty is on Google Play — Sourty</title>
+<meta name="description" content="Sourty is out on Google Play. Free, with no ads.">
 <link rel="canonical" href="https://sourty-app.github.io/en/waitlist/">
 <link rel="alternate" hreflang="ar" href="https://sourty-app.github.io/waitlist/">
 <link rel="alternate" hreflang="en" href="https://sourty-app.github.io/en/waitlist/">
 <link rel="alternate" hreflang="x-default" href="https://sourty-app.github.io/waitlist/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sourty · صورتي">
-<meta property="og:title" content="Join the Sourty waitlist ✨">
-<meta property="og:description" content="Describe the photo, Sourty finds it. Sign up and we'll tell you when it's out.">
+<meta property="og:title" content="Sourty is on Google Play 🎉">
+<meta property="og:description" content="Sourty is out on Google Play. Free, with no ads.">
 <meta property="og:url" content="https://sourty-app.github.io/en/waitlist/">
 <meta property="og:image" content="https://sourty-app.github.io/assets/img/og-en.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -46,70 +47,12 @@
 
 <main id="main">
   <div class="wrap narrow">
-    <div class="page-head">
-      <h1>Join the waitlist&nbsp;✨</h1>
-      <p>Sourty is getting ready for Google Play. You can try it on your phone before it's out, or leave your details and we'll let you know as soon as it's released.</p>
-    </div>
-
-    <div class="form-wrap">
-      <form class="form" data-waitlist data-endpoint="https://script.google.com/macros/s/AKfycbyCx4sYYJ8Oi8bRlQgfupOWc4MKRLBI8ZF2JYwPU7FBeu-rVr9c0QcF_ZVKI650qOsP/exec" novalidate>
-        <div class="field">
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-err">
-          <p class="err" id="name-err">Please enter your name, even just your first name.</p>
-        </div>
-        <fieldset class="field choice" aria-describedby="mode-err">
-          <legend>What would you like?</legend>
-          <label class="opt"><input type="radio" name="mode" value="test"><span><b>I want to try it now</b><small>Two weeks on my phone</small></span></label>
-          <ul class="test-note only-test" aria-label="Before you try it">
-            <li>For Android phones, not iPhone.</li>
-            <li>The download is about 341 MB.</li>
-            <li>The first time, it takes a while to understand your photos. After that, search shows results in a second.</li>
-            <li>Please keep it installed on your phone for 14 days.</li>
-          </ul>
-          <label class="opt"><input type="radio" name="mode" value="notify"><span><b>Tell me when it's out</b></span></label>
-          <p class="err" id="mode-err">Please pick one of the two.</p>
-        </fieldset>
-        <div class="field">
-          <label for="contact"><span class="only-notify">WhatsApp number or email</span><span class="only-test">The Gmail address you use for Google Play on your phone</span></label>
-          <p class="hint" id="contact-hint"><span class="only-notify">So we can tell you when Sourty is out.</span><span class="only-test">It must be the same email signed in to Google Play on your phone, so Google knows you're a tester. To find it, open Google Play and tap your profile picture at the top.</span></p>
-          <input id="contact" name="contact" type="text" inputmode="email" autocomplete="email" maxlength="120" required aria-describedby="contact-hint contact-err">
-          <p class="err" id="contact-err"><span class="only-notify">Enter a WhatsApp number (like 01012345678) or a valid email.</span><span class="only-test">Enter your Gmail address, like name@gmail.com</span></p>
-        </div>
-        <div class="field">
-          <label for="phone">Your phone</label>
-          <p class="hint" id="phone-hint">Sourty is coming to phones with Android 10 or newer.</p>
-          <input id="phone" name="phone" type="text" maxlength="80" required placeholder="e.g. Samsung A54" aria-describedby="phone-hint phone-err">
-          <div class="chips" aria-label="Quick picks">
-            <button type="button" data-pick="Samsung">Samsung</button>
-            <button type="button" data-pick="Xiaomi / Redmi">Xiaomi / Redmi</button>
-            <button type="button" data-pick="OPPO">OPPO</button>
-            <button type="button" data-pick="realme">realme</button>
-            <button type="button" data-pick="Honor">Honor</button>
-            <button type="button" data-pick="Huawei">Huawei</button>
-            <button type="button" data-pick="vivo">vivo</button>
-            <button type="button" data-pick="Infinix / Tecno">Infinix / Tecno</button>
-            <button type="button" data-pick="iPhone">iPhone</button>
-          </div>
-          <p class="ios-note" id="ios-note" role="status" hidden>Sourty isn't available on iPhone yet. Sign up and we'll let you know when it's out.</p>
-          <p class="err" id="phone-err">Enter your phone, or pick one above.</p>
-        </div>
-        <div class="field">
-          <label for="wish">Which photo do you look for most on your phone and can't find?</label>
-          <p class="hint" id="wish-hint">Optional, but it really helps us&nbsp;💡</p>
-          <textarea id="wish" name="wish" maxlength="500" placeholder="e.g. my electricity receipt, a photo of my ID…" aria-describedby="wish-hint"></textarea>
-        </div>
-        <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-        <p class="consent">We use your details to tell you when Sourty is released, or to add you as a tester on Google Play if you chose to try it. We won't give them to anyone else, and you can ask us to delete them at any time. Details in the <a href="/en/privacy/#website">privacy policy</a>.</p>
-        <button class="btn" type="submit">Sign me up</button>
-        <p class="form-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="thanks" role="status">
-        <h2 tabindex="-1">You're on the list, thank you&nbsp;🎉</h2>
-        <p class="only-notify">We'll let you know as soon as Sourty is on Google Play.</p>
-        <p class="only-test">We'll add your email as a tester on Google Play and send the test link to that email.</p>
-        <p style="margin-top:20px"><a href="/en/">Back to home</a></p>
-      </div>
+    <div class="page-head launched">
+      <h1>Sourty is out on Google Play&nbsp;🎉</h1>
+      <p>The waitlist is closed, and Sourty is now available to download. Free, with no ads, for Android 10 or newer.</p>
+      <div class="actions get-row"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.sourty.app"><img src="/assets/img/play-badge-en.png" alt="Get it on Google Play" width="478" height="142"></a><div class="qr-card"><img src="/assets/img/qr-play.svg" alt="" width="96" height="96"><p><b>On a computer?</b><br>Scan the code with your phone camera to open Sourty on Google Play.</p></div></div>
+      <p class="ios-note-dl">Sourty is available for Android phones. It isn't on iPhone yet.</p>
+      <p class="thanks-note">Thank you to everyone who signed up and tested with us&nbsp;🙏</p>
     </div>
   </div>
 </main>
@@ -123,6 +66,7 @@
       <a href="/waitlist/" hreflang="ar" lang="ar">عربي</a>
     </nav>
   </div>
+  <div class="wrap"><p class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</p></div>
 </footer>
 </body>
 </html>

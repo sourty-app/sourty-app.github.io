@@ -32,6 +32,23 @@
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
 
+  /* Phones: a small "get the app" bar once the hero badge has scrolled away; hidden again near the final section. */
+  var bar = document.querySelector('.get-bar');
+  var heroGet = document.querySelector('.hero .actions');
+  var finalSec = document.querySelector('.final');
+  if (bar && heroGet && finalSec && 'IntersectionObserver' in window && !root.classList.contains('ios')) {
+    var pastHero = false, atFinal = false;
+    var sync = function () {
+      var show = pastHero && !atFinal;
+      if (show) bar.hidden = false;
+      bar.classList.toggle('show', show);
+      bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+      bar.querySelector('a').tabIndex = show ? 0 : -1;
+    };
+    new IntersectionObserver(function (e) { pastHero = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; sync(); }).observe(heroGet);
+    new IntersectionObserver(function (e) { atFinal = e[0].isIntersecting; sync(); }, { rootMargin: '0px 0px 120px 0px' }).observe(finalSec);
+  }
+
   /* Hero demo: types example searches and swaps the drawn result. */
   var demo = document.querySelector('[data-demo]');
   if (demo) {
